@@ -1,10 +1,10 @@
 # 🎓 Assignment: Student Performance Prediction Using Artificial Neural Networks (ANN)
 
 **Student Name:** Syed Muhammad Umer Bukhari  
-**Course Name:** Ai Data Science, Machine Learning / Deep Learning]  
-**Instructor Name:** [Muhammad Usman]  
+**Course Name:** Ai Data Science, Machine Learning / Deep Learning
+**Instructor Name:** Muhammad Usman
 **Submission Date:** 02-sep-2026
-**Repository:** [Student-Performance-Prediction-ANN](https://github.com/YOUR_USERNAME/Student-Performance-Prediction-ANN)
+**Repository:** Student-Performance-Prediction-ANN](https://github.com/YOUR_USERNAME/Student-Performance-Prediction-ANN)
 
 ---
 
